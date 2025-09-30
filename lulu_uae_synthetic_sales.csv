@@ -1,0 +1,101 @@
+receipt_id,transaction_datetime,emirate,store,channel,payment_method,product_category,quantity,unit_price,gross_amount,discount_amount,net_amount,gender,age_group,marital_status,loyalty_tier,nationality
+LU202500001,2025-04-13 18:44:00,Abu Dhabi,Lulu Express 3,In-Store,Card,Home & Kitchen,8,300.64,2405.12,240.51,2164.61,Female,25-34,Married,Gold,UK
+LU202500002,2025-04-17 12:12:00,Abu Dhabi,Lulu Mall 2,In-Store,Card,Fashion,1,215.27,215.27,17.22,198.05,Male,25-34,Single,Bronze,UK
+LU202500003,2025-03-13 18:51:00,Ajman,Lulu Mall 1,In-Store,Card,Grocery,1,280.38,280.38,8.41,271.97,Male,35-44,Married,Bronze,Philippines
+LU202500004,2025-07-08 22:01:00,Abu Dhabi,Lulu Express 4,In-Store,Card,Toys,1,318.27,318.27,15.91,302.36,Female,35-44,Single,Platinum,UAE
+LU202500005,2025-01-21 09:08:00,Dubai,Lulu Hyper 1,In-Store,Card,Grocery,3,317.86,953.58,19.07,934.51,Male,35-44,Married,Bronze,USA
+LU202500006,2025-04-13 16:38:00,Dubai,Lulu Mall 4,In-Store,Card,Home & Kitchen,1,470.44,470.44,28.23,442.21,Male,18-24,Married,Silver,Philippines
+LU202500007,2025-05-02 15:08:00,Ras Al Khaimah,Lulu Mall 4,In-Store,Online,Grocery,2,132.63,265.26,29.18,236.08,Male,25-34,Single,Gold,Philippines
+LU202500008,2025-08-03 11:47:00,Abu Dhabi,Lulu Mall 3,In-Store,Card,Home & Kitchen,6,304.4,1826.4,127.85,1698.55,Female,45-54,Married,Bronze,UAE
+LU202500009,2025-03-29 16:06:00,Abu Dhabi,Lulu Express 4,Online,Card,Fresh Food,1,248.47,248.47,9.94,238.53,Female,18-24,Single,Silver,Bangladesh
+LU202500010,2025-04-10 10:20:00,Sharjah,Lulu Mall 2,Online,Card,Grocery,6,316.68,1900.08,0.0,1900.08,Male,35-44,Married,Silver,Bangladesh
+LU202500011,2025-06-01 20:40:00,Dubai,Lulu Express 3,In-Store,Card,Electronics,15,236.56,3548.4,319.36,3229.04,Male,25-34,Single,Silver,Philippines
+LU202500012,2025-05-11 17:41:00,Ras Al Khaimah,Lulu Express 4,In-Store,Wallet,Grocery,1,87.24,87.24,3.49,83.75,Male,35-44,Married,Platinum,Pakistan
+LU202500013,2025-05-30 15:28:00,Ras Al Khaimah,Lulu Express 1,In-Store,Card,Fresh Food,1,424.79,424.79,33.98,390.81,Female,35-44,Single,Silver,Bangladesh
+LU202500014,2025-09-15 20:50:00,Abu Dhabi,Lulu Mall 2,In-Store,Cash,Fresh Food,3,398.51,1195.53,23.91,1171.62,Male,25-34,Married,Bronze,UK
+LU202500015,2025-07-11 16:52:00,Dubai,Lulu Express 2,Online,Wallet,Grocery,5,127.37,636.85,0.0,636.85,Male,18-24,Married,Bronze,Other
+LU202500016,2025-06-10 09:55:00,Abu Dhabi,Lulu Hyper 3,In-Store,Online,Home & Kitchen,2,163.51,327.02,26.16,300.86,Female,25-34,Married,Bronze,Philippines
+LU202500017,2025-01-22 17:39:00,Abu Dhabi,Lulu Mall 1,In-Store,Card,Fresh Food,7,222.85,1559.95,62.4,1497.55,Male,18-24,Single,Platinum,UK
+LU202500018,2025-09-10 20:04:00,Ras Al Khaimah,Lulu Mall 1,In-Store,Card,Grocery,1,172.91,172.91,8.65,164.26,Female,35-44,Married,Bronze,UK
+LU202500019,2025-08-24 18:57:00,Abu Dhabi,Lulu Mall 2,In-Store,Card,Fresh Food,1,309.08,309.08,12.36,296.72,Male,55+,Single,Bronze,Egypt
+LU202500020,2025-02-18 11:59:00,Ras Al Khaimah,Lulu Mall 4,Online,Cash,Toys,4,339.55,1358.2,95.07,1263.13,Male,35-44,Married,Silver,UK
+LU202500021,2025-02-28 09:25:00,Abu Dhabi,Lulu Mall 4,In-Store,Card,Fashion,1,12.06,12.06,0.84,11.22,Female,45-54,Married,Gold,USA
+LU202500022,2025-06-19 21:56:00,Abu Dhabi,Lulu Express 1,In-Store,Wallet,Home & Kitchen,1,210.72,210.72,6.32,204.4,Female,18-24,Married,Bronze,Pakistan
+LU202500023,2025-07-07 17:34:00,Dubai,Lulu Express 2,In-Store,Card,Fresh Food,8,429.63,3437.04,481.19,2955.85,Male,35-44,Married,Silver,Pakistan
+LU202500024,2025-07-09 22:30:00,Abu Dhabi,Lulu Mall 1,In-Store,Wallet,Fresh Food,1,161.7,161.7,6.47,155.23,Female,35-44,Married,Bronze,Philippines
+LU202500025,2025-06-24 19:17:00,Ras Al Khaimah,Lulu Express 1,In-Store,Wallet,Electronics,4,59.39,237.56,19.0,218.56,Male,35-44,Married,Bronze,Other
+LU202500026,2025-02-20 11:07:00,Fujairah,Lulu Mall 4,Online,Cash,Grocery,1,45.16,45.16,6.32,38.84,Female,45-54,Married,Gold,USA
+LU202500027,2025-02-24 22:02:00,Dubai,Lulu Express 4,In-Store,Card,Fresh Food,1,353.43,353.43,7.07,346.36,Male,45-54,Married,Platinum,Pakistan
+LU202500028,2025-09-01 17:55:00,Abu Dhabi,Lulu Express 3,In-Store,Card,Health & Beauty,1,240.42,240.42,0.0,240.42,Male,35-44,Married,Gold,Other
+LU202500029,2025-05-11 09:52:00,Dubai,Lulu Express 4,Online,Wallet,Grocery,1,348.62,348.62,6.97,341.65,Male,45-54,Other,Silver,Egypt
+LU202500030,2025-05-15 16:57:00,Dubai,Lulu Express 1,In-Store,Card,Fresh Food,1,324.48,324.48,3.24,321.24,Male,35-44,Married,Platinum,USA
+LU202500031,2025-01-21 17:01:00,Abu Dhabi,Lulu Hyper 3,In-Store,Cash,Grocery,1,69.19,69.19,9.69,59.5,Male,25-34,Single,Silver,UAE
+LU202500032,2025-06-16 14:58:00,Abu Dhabi,Lulu Mall 4,Online,Card,Health & Beauty,2,192.3,384.6,0.0,384.6,Female,35-44,Single,Bronze,Bangladesh
+LU202500033,2025-03-30 22:08:00,Ajman,Lulu Hyper 4,In-Store,Online,Fashion,17,279.05,4743.85,189.75,4554.1,Female,25-34,Married,Bronze,UK
+LU202500034,2025-01-14 19:49:00,Abu Dhabi,Lulu Express 2,In-Store,Cash,Fresh Food,2,386.84,773.68,69.63,704.05,Female,35-44,Single,Silver,India
+LU202500035,2025-08-30 19:50:00,Ajman,Lulu Hyper 1,In-Store,Cash,Health & Beauty,1,70.78,70.78,0.0,70.78,Male,35-44,Married,Bronze,UK
+LU202500036,2025-09-22 09:59:00,Umm Al Quwain,Lulu Mall 1,In-Store,Cash,Electronics,1,421.52,421.52,54.8,366.72,Male,35-44,Married,Bronze,UK
+LU202500037,2025-02-22 17:02:00,Abu Dhabi,Lulu Mall 3,In-Store,Card,Electronics,1,349.74,349.74,31.48,318.26,Male,35-44,Single,Bronze,Philippines
+LU202500038,2025-04-02 17:11:00,Ajman,Lulu Express 4,In-Store,Card,Grocery,1,62.96,62.96,0.63,62.33,Male,55+,Married,Bronze,Egypt
+LU202500039,2025-09-21 12:14:00,Abu Dhabi,Lulu Hyper 3,In-Store,Card,Fresh Food,1,190.51,190.51,13.34,177.17,Male,35-44,Married,Bronze,Other
+LU202500040,2025-02-04 22:42:00,Dubai,Lulu Hyper 2,In-Store,Card,Health & Beauty,3,447.92,1343.76,26.88,1316.88,Female,25-34,Married,Silver,India
+LU202500041,2025-07-25 21:19:00,Dubai,Lulu Hyper 1,In-Store,Card,Health & Beauty,5,47.33,236.65,0.0,236.65,Male,25-34,Married,Bronze,Other
+LU202500042,2025-03-22 14:51:00,Dubai,Lulu Mall 3,In-Store,Card,Electronics,1,144.04,144.04,10.08,133.96,Male,35-44,Married,Silver,Bangladesh
+LU202500043,2025-02-19 19:03:00,Dubai,Lulu Mall 4,In-Store,Card,Grocery,2,425.86,851.72,59.62,792.1,Male,25-34,Other,Silver,UAE
+LU202500044,2025-01-02 14:03:00,Abu Dhabi,Lulu Hyper 2,In-Store,Card,Electronics,4,95.96,383.84,42.22,341.62,Female,25-34,Married,Gold,India
+LU202500045,2025-02-23 15:09:00,Dubai,Lulu Mall 2,In-Store,Card,Electronics,2,28.76,57.52,1.15,56.37,Male,25-34,Single,Silver,Bangladesh
+LU202500046,2025-04-16 13:59:00,Fujairah,Lulu Mall 2,In-Store,Cash,Grocery,4,56.03,224.12,8.96,215.16,Male,45-54,Single,Silver,UAE
+LU202500047,2025-09-17 11:20:00,Fujairah,Lulu Hyper 3,In-Store,Card,Fashion,4,414.49,1657.96,165.8,1492.16,Male,35-44,Married,Bronze,Philippines
+LU202500048,2025-07-10 09:22:00,Abu Dhabi,Lulu Mall 2,In-Store,Cash,Home & Kitchen,6,313.18,1879.08,169.12,1709.96,Male,35-44,Married,Bronze,Other
+LU202500049,2025-08-06 21:32:00,Dubai,Lulu Hyper 2,In-Store,Card,Fashion,8,314.97,2519.76,50.4,2469.36,Male,25-34,Single,Silver,Egypt
+LU202500050,2025-02-13 18:32:00,Dubai,Lulu Hyper 2,In-Store,Card,Health & Beauty,3,248.51,745.53,29.82,715.71,Female,45-54,Single,Bronze,Egypt
+LU202500051,2025-06-11 19:26:00,Abu Dhabi,Lulu Express 2,In-Store,Cash,Grocery,3,321.65,964.95,77.2,887.75,Male,25-34,Married,Silver,USA
+LU202500052,2025-07-21 12:47:00,Dubai,Lulu Hyper 1,In-Store,Card,Fresh Food,6,466.26,2797.56,419.63,2377.93,Male,45-54,Married,Bronze,USA
+LU202500053,2025-09-27 13:46:00,Dubai,Lulu Mall 1,In-Store,Wallet,Fresh Food,7,227.07,1589.49,302.0,1287.49,Female,35-44,Single,Silver,Other
+LU202500054,2025-08-03 09:42:00,Abu Dhabi,Lulu Express 4,Online,Card,Electronics,1,369.54,369.54,33.26,336.28,Male,45-54,Single,Bronze,Pakistan
+LU202500055,2025-09-09 12:40:00,Abu Dhabi,Lulu Hyper 4,In-Store,Card,Fashion,3,9.51,28.53,0.29,28.24,Female,25-34,Married,Bronze,Egypt
+LU202500056,2025-07-09 22:28:00,Abu Dhabi,Lulu Express 1,In-Store,Card,Grocery,4,176.65,706.6,63.59,643.01,Male,18-24,Other,Silver,UAE
+LU202500057,2025-08-01 21:54:00,Dubai,Lulu Mall 2,In-Store,Card,Fresh Food,1,281.14,281.14,11.25,269.89,Male,45-54,Married,Bronze,Philippines
+LU202500058,2025-07-27 11:23:00,Ras Al Khaimah,Lulu Hyper 3,Online,Wallet,Toys,1,277.21,277.21,11.09,266.12,Male,25-34,Married,Bronze,UK
+LU202500059,2025-08-25 12:51:00,Abu Dhabi,Lulu Mall 2,In-Store,Card,Home & Kitchen,1,361.97,361.97,25.34,336.63,Male,35-44,Single,Silver,Philippines
+LU202500060,2025-02-22 10:01:00,Dubai,Lulu Express 1,Online,Card,Health & Beauty,6,322.53,1935.18,135.46,1799.72,Male,25-34,Married,Bronze,UK
+LU202500061,2025-08-05 14:43:00,Ras Al Khaimah,Lulu Hyper 1,In-Store,Card,Grocery,2,219.75,439.5,30.77,408.73,Female,25-34,Married,Bronze,UK
+LU202500062,2025-09-09 17:53:00,Abu Dhabi,Lulu Express 3,In-Store,Cash,Fresh Food,3,203.07,609.21,36.55,572.66,Female,25-34,Married,Gold,UAE
+LU202500063,2025-07-07 18:11:00,Dubai,Lulu Express 2,Online,Card,Grocery,2,139.21,278.42,44.55,233.87,Male,18-24,Married,Silver,Egypt
+LU202500064,2025-02-10 13:27:00,Abu Dhabi,Lulu Hyper 2,In-Store,Card,Grocery,2,419.54,839.08,83.91,755.17,Male,18-24,Married,Gold,USA
+LU202500065,2025-06-06 11:53:00,Sharjah,Lulu Express 2,In-Store,Card,Home & Kitchen,1,179.77,179.77,1.8,177.97,Male,25-34,Other,Bronze,Egypt
+LU202500066,2025-01-15 19:33:00,Dubai,Lulu Mall 4,In-Store,Wallet,Electronics,5,477.75,2388.75,262.76,2125.99,Female,55+,Married,Bronze,Pakistan
+LU202500067,2025-03-06 11:36:00,Dubai,Lulu Express 4,In-Store,Wallet,Fresh Food,4,348.26,1393.04,125.37,1267.67,Male,25-34,Single,Bronze,USA
+LU202500068,2025-01-09 16:24:00,Abu Dhabi,Lulu Mall 2,In-Store,Cash,Health & Beauty,3,319.7,959.1,0.0,959.1,Female,18-24,Other,Bronze,USA
+LU202500069,2025-05-09 16:49:00,Umm Al Quwain,Lulu Mall 1,In-Store,Card,Toys,1,62.9,62.9,1.26,61.64,Female,35-44,Single,Silver,UK
+LU202500070,2025-05-16 13:42:00,Dubai,Lulu Express 3,In-Store,Card,Grocery,1,41.25,41.25,3.71,37.54,Female,35-44,Single,Silver,UK
+LU202500071,2025-03-04 11:58:00,Dubai,Lulu Mall 4,In-Store,Wallet,Grocery,2,118.78,237.56,23.76,213.8,Female,18-24,Single,Silver,Bangladesh
+LU202500072,2025-05-19 12:04:00,Fujairah,Lulu Hyper 1,In-Store,Card,Electronics,1,170.18,170.18,10.21,159.97,Male,45-54,Married,Silver,Other
+LU202500073,2025-03-22 20:58:00,Sharjah,Lulu Mall 2,In-Store,Card,Grocery,13,215.6,2802.8,392.39,2410.41,Male,25-34,Single,Gold,India
+LU202500074,2025-06-12 12:28:00,Ras Al Khaimah,Lulu Mall 4,In-Store,Card,Fresh Food,14,118.14,1653.96,16.54,1637.42,Female,18-24,Married,Gold,USA
+LU202500075,2025-09-18 22:16:00,Dubai,Lulu Mall 2,In-Store,Card,Grocery,1,484.64,484.64,63.0,421.64,Female,35-44,Single,Bronze,Other
+LU202500076,2025-08-19 21:08:00,Abu Dhabi,Lulu Hyper 3,Online,Card,Fashion,1,138.66,138.66,4.16,134.5,Female,25-34,Single,Silver,Other
+LU202500077,2025-02-10 09:49:00,Abu Dhabi,Lulu Hyper 1,In-Store,Card,Fresh Food,3,249.45,748.35,22.45,725.9,Female,18-24,Single,Gold,India
+LU202500078,2025-01-28 20:32:00,Dubai,Lulu Hyper 4,Online,Cash,Electronics,2,434.48,868.96,60.83,808.13,Male,35-44,Married,Bronze,India
+LU202500079,2025-05-15 22:38:00,Abu Dhabi,Lulu Express 3,In-Store,Card,Home & Kitchen,6,436.31,2617.86,104.71,2513.15,Male,25-34,Single,Gold,Pakistan
+LU202500080,2025-07-20 14:18:00,Abu Dhabi,Lulu Hyper 2,In-Store,Card,Electronics,1,409.88,409.88,8.2,401.68,Female,45-54,Married,Bronze,UAE
+LU202500081,2025-09-25 18:53:00,Sharjah,Lulu Mall 3,Online,Cash,Grocery,1,152.58,152.58,6.1,146.48,Male,55+,Single,Silver,Egypt
+LU202500082,2025-02-02 11:10:00,Dubai,Lulu Hyper 2,In-Store,Card,Home & Kitchen,1,411.29,411.29,28.79,382.5,Female,18-24,Married,Platinum,Pakistan
+LU202500083,2025-02-17 19:02:00,Dubai,Lulu Hyper 2,In-Store,Cash,Grocery,1,43.94,43.94,5.27,38.67,Male,25-34,Other,Bronze,Other
+LU202500084,2025-03-03 10:34:00,Ras Al Khaimah,Lulu Mall 4,In-Store,Online,Fresh Food,1,447.37,447.37,58.16,389.21,Male,25-34,Married,Bronze,Pakistan
+LU202500085,2025-08-04 21:43:00,Abu Dhabi,Lulu Express 3,In-Store,Card,Grocery,1,228.49,228.49,9.14,219.35,Female,25-34,Married,Silver,USA
+LU202500086,2025-04-09 14:53:00,Abu Dhabi,Lulu Hyper 1,In-Store,Card,Grocery,1,247.32,247.32,14.84,232.48,Female,35-44,Married,Silver,UK
+LU202500087,2025-06-21 14:40:00,Dubai,Lulu Express 4,In-Store,Card,Grocery,2,147.96,295.92,29.59,266.33,Female,25-34,Other,Bronze,Egypt
+LU202500088,2025-08-02 10:32:00,Abu Dhabi,Lulu Express 3,In-Store,Card,Home & Kitchen,1,165.25,165.25,13.22,152.03,Male,18-24,Single,Platinum,Bangladesh
+LU202500089,2025-02-04 21:02:00,Abu Dhabi,Lulu Express 3,In-Store,Cash,Toys,5,23.47,117.35,9.39,107.96,Male,18-24,Single,Bronze,India
+LU202500090,2025-08-15 19:19:00,Umm Al Quwain,Lulu Mall 2,In-Store,Cash,Toys,2,243.75,487.5,34.12,453.38,Female,35-44,Married,Bronze,USA
+LU202500091,2025-04-11 15:31:00,Dubai,Lulu Express 2,In-Store,Card,Grocery,6,111.95,671.7,60.45,611.25,Female,45-54,Married,Bronze,India
+LU202500092,2025-05-11 09:06:00,Dubai,Lulu Express 3,In-Store,Card,Fresh Food,1,210.94,210.94,6.33,204.61,Male,35-44,Single,Platinum,Other
+LU202500093,2025-09-14 10:35:00,Dubai,Lulu Mall 3,In-Store,Card,Health & Beauty,2,258.46,516.92,20.68,496.24,Female,35-44,Married,Bronze,Pakistan
+LU202500094,2025-01-05 18:07:00,Ajman,Lulu Express 1,In-Store,Card,Fresh Food,5,120.19,600.95,36.06,564.89,Female,25-34,Single,Silver,Bangladesh
+LU202500095,2025-08-06 10:38:00,Dubai,Lulu Express 4,In-Store,Card,Fashion,6,224.32,1345.92,0.0,1345.92,Female,35-44,Single,Silver,Egypt
+LU202500096,2025-09-12 11:53:00,Abu Dhabi,Lulu Mall 4,In-Store,Online,Health & Beauty,1,120.32,120.32,8.42,111.9,Male,55+,Single,Silver,UAE
+LU202500097,2025-07-26 20:36:00,Abu Dhabi,Lulu Mall 3,Online,Card,Electronics,1,191.54,191.54,0.0,191.54,Male,25-34,Married,Bronze,Pakistan
+LU202500098,2025-01-15 15:34:00,Sharjah,Lulu Hyper 4,In-Store,Card,Grocery,8,22.55,180.4,21.65,158.75,Female,25-34,Married,Silver,Pakistan
+LU202500099,2025-02-11 19:49:00,Dubai,Lulu Hyper 3,Online,Card,Toys,9,320.64,2885.76,144.29,2741.47,Female,25-34,Married,Bronze,Pakistan
+LU202500100,2025-06-28 14:04:00,Dubai,Lulu Hyper 1,In-Store,Online,Grocery,1,337.28,337.28,37.1,300.18,Male,18-24,Single,Bronze,India
